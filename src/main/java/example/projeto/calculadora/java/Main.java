@@ -4,6 +4,8 @@
 
 package example.projeto.calculadora.java;
 
+import java.util.Scanner;
+
 /**
  *
  * @author camar
@@ -11,6 +13,8 @@ package example.projeto.calculadora.java;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Scanner sc = new Scanner(System.in);
+        
+        
     }
 }
