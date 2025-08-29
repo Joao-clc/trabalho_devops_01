@@ -9,5 +9,11 @@ package example.projeto.calculadora.java;
  * @author camar
  */
 public class Calculadora {
+    private double num1;
+    private double num2;
     
+    
+   public static double somar(double num1, double num2){
+       return num1 + num2;
+   }
 }
